@@ -105,16 +105,32 @@
       (actions ? '<p class="actions">' + actions + '</p>' : '') + '</article>';
   }
 
+  // An event moves to "past" automatically the day after its "date" (YYYY-MM-DD, local time).
+  function todayISO() {
+    var d = new Date();
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
   function renderEvents(events) {
+    var today = todayISO();
+    events.forEach(function (e) {
+      if (e.date && e.date < today) e.status = 'past';
+    });
+    var upcoming = events.filter(function (e) { return e.status === 'upcoming'; })
+      .sort(function (a, b) { return (a.date || '9999').localeCompare(b.date || '9999'); });
+    var past = events.filter(function (e) { return e.status === 'past'; })
+      .sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+    var none = '<p class="muted">No upcoming events announced yet. <a href="join.html">Join the network</a> to hear about the next one.</p>';
     $$('[data-events]').forEach(function (el) {
-      var mode = el.getAttribute('data-events');
-      var list = events.filter(function (e) {
-        if (mode === 'featured') return e.featured;
-        return e.status === mode;
-      });
+      var mode = el.getAttribute('data-events'), list;
+      if (mode === 'featured') {
+        list = upcoming.filter(function (e) { return e.featured; });
+        if (!list.length) list = upcoming.slice(0, 1);
+      } else {
+        list = mode === 'past' ? past : upcoming;
+      }
       el.innerHTML = list.length ? list.map(function (e) {
         return eventCard(e, { featured: mode === 'featured', compact: el.hasAttribute('data-compact') });
-      }).join('') : '<p class="muted">Nothing listed yet.</p>';
+      }).join('') : (mode === 'past' ? '<p class="muted">Nothing listed yet.</p>' : none);
     });
   }
 

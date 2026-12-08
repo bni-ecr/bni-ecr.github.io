@@ -36,22 +36,5 @@
     "profileLabel": "",
     "photo": "",
     "featured": true
-  },
-  {
-    "name": "Your profile could be here",
-    "role": "",
-    "institution": "[Institution]",
-    "country": "[Country]",
-    "stage": "[Career stage]",
-    "focus": "[Research focus. Profiles are added only with the member’s consent.]",
-    "system": "[Crop or system]",
-    "expertise": [
-      "[Method]",
-      "[Area of expertise]"
-    ],
-    "profileUrl": "",
-    "profileLabel": "",
-    "photo": "",
-    "placeholder": true
   }
 ]
