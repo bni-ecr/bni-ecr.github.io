@@ -1,39 +1,54 @@
 [
   {
-    "id": "tsukuba-2026",
+    "id": "bni-flagship-webinar-2026-12",
     "featured": true,
     "status": "upcoming",
-    "title": "BNI Frontiers: Early-Career Perspectives",
-    "partOf": "6th International BNI Consortium Meeting",
-    "dateLabel": "Wednesday, 2 December 2026",
-    "time": "15:45–18:00",
-    "timezone": "Japan Standard Time (UTC+9)",
-    "start": "2026-12-02T15:45:00+09:00",
-    "end": "2026-12-02T18:00:00+09:00",
-    "location": "International Congress Center “EPOCHAL TSUKUBA”, Tsukuba, Japan",
-    "format": "In person",
-    "chairs": ["Gabriel S. Rocha", "Guntur V. Subbarao"],
-    "summary": "A session for early-career researchers to present their work, meet other BNI researchers and discuss future collaborations.",
-    "programme": [
-      { "time": "15:45", "item": "Welcome and introduction to the BNI-ECR Network" },
-      { "time": "", "item": "Up to six short oral presentations by early-career researchers (maximum 10 minutes each)" },
-      { "time": "≈17:00–18:00", "item": "Poster presentations, networking and coffee" }
-    ],
-    "note": "Programme subject to updates.",
-    "link": ""
-  },
-  {
-    "id": "next-network-meeting",
-    "featured": false,
-    "status": "upcoming",
-    "placeholder": true,
-    "title": "Next online network meeting",
-    "dateLabel": "Date to be announced",
+    "title": "BNI Flagship webinar: From inhibition to promotion: what temperate cover crops do to nitrifiers",
+    "partOf": "BNI flagship webinar series of the Global Research Alliance",
+    "dateLabel": "Thursday, 10 December 2026",
     "time": "",
     "timezone": "",
-    "location": "Online",
+    "location": "Online (Microsoft Teams)",
     "format": "Online",
-    "summary": "Network meetings take place roughly every two months, at rotating times to suit different time zones. [PLACEHOLDER: replace with the confirmed date, time and talks.]",
+    "chairs": [],
+    "summary": "Our co-coordinator Gabriel S. Rocha (Netherlands Institute of Ecology) presents a screen of root exudates from 25 cultivars of 13 temperate cover-crop species against the ammonia oxidizer *Nitrosospira multiformis*. The webinar is hosted by the BNI flagship co-leads, not by the BNI-ECR Network.",
+    "programme": [
+      {
+        "time": "",
+        "item": "Welcome and short update on recent activities of the BNI flagship"
+      },
+      {
+        "time": "",
+        "item": "Presentation by Gabriel S. Rocha"
+      },
+      {
+        "time": "",
+        "item": "Q&A"
+      },
+      {
+        "time": "",
+        "item": "Wrap up"
+      }
+    ],
+    "note": "Time and joining details come from the flagship’s invitation.",
+    "link": "https://globalresearchalliance.org/flagship-projects/accelerating-the-development-of-bni-as-a-n2o-mitigation-strategy-for-agricultural-systems/"
+  },
+  {
+    "id": "tsukuba-2026",
+    "featured": false,
+    "status": "past",
+    "title": "BNI Frontiers: Early-Career Perspectives",
+    "partOf": "6th International BNI Consortium Meeting",
+    "dateLabel": "2 December 2026",
+    "time": "15:45–18:00",
+    "timezone": "Japan Standard Time (UTC+9)",
+    "location": "International Congress Center “EPOCHAL TSUKUBA”, Tsukuba, Japan",
+    "format": "In person",
+    "chairs": [
+      "Gabriel S. Rocha",
+      "Guntur V. Subbarao"
+    ],
+    "summary": "Session for early-career researchers to present their work, meet other BNI researchers and discuss future collaborations, with short oral presentations, posters and networking.",
     "programme": [],
     "note": "",
     "link": ""
