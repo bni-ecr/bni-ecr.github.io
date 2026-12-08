@@ -197,3 +197,13 @@ section.block.soil { background: var(--soil-100); border-block: 1px solid #e0d3c
 .diagram svg { min-width: 620px; }
 .two-col > *, .grid > * { min-width: 0; }
 .diagram img { display: block; width: 100%; min-width: 720px; height: auto; border-radius: 8px; }
+
+/* Spotlight band (home) */
+.spotlight-band { background: var(--soil-100); border-block: 1px solid #e0d3c1; padding: 44px 0 !important; }
+.spotlight-band[hidden] { display: none; }
+.spotlight { display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: center; background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--soil-700); border-radius: var(--radius); padding: 28px 32px; }
+.spotlight h2 { margin-bottom: .3em; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+.spotlight p { max-width: 46em; }
+.spotlight .deadline { font-weight: 700; color: var(--soil-700); }
+.tag-spot { background: var(--soil-700); color: #fff; }
+@media (max-width: 760px) { .spotlight { grid-template-columns: 1fr; padding: 22px; } }

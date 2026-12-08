@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "until": "2027-01-31",
+  "label": "Opportunity spotlight",
+  "title": "Early Career Recruitment Bursary, University of Aberdeen",
+  "text": "A travel bursary for early-career researchers to spend up to a week in Aberdeen co-developing a competitive postdoctoral or independent fellowship application with the School of Biological Sciences. Covers return travel and subsistence.",
+  "deadline": "Priority deadline: 15 January 2027 (rolling afterwards)",
+  "linkLabel": "Read the call and how to apply",
+  "url": "https://www.abdn.ac.uk/sbs/blog/early-career-recruitment-bursary-ecology-evolution-environment-and-ecophysiology/",
+  "source": "Shared by Prof. Cécile Gubry-Rangin. Not run by the BNI-ECR Network.",
+  "_help": "Set enabled to false, or change until (YYYY-MM-DD), to hide this. Edit the text to feature something else."
+}

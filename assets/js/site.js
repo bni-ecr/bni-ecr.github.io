@@ -202,7 +202,25 @@
     });
   }
 
+  /* ---------- Spotlight (home page) ---------- */
+  function renderSpotlight(sp) {
+    $$('[data-spotlight]').forEach(function (el) {
+      var today = new Date().toISOString().slice(0, 10);
+      if (!sp || !sp.enabled || (sp.until && today > sp.until)) { el.hidden = true; return; }
+      var wrap = $('.wrap', el);
+      wrap.innerHTML =
+        '<article class="spotlight"><div><span class="tag tag-spot">' + esc(sp.label || 'Spotlight') + '</span>' +
+        '<h2>' + rich(sp.title) + '</h2><p>' + rich(sp.text) + '</p>' +
+        (sp.deadline ? '<p class="deadline">' + rich(sp.deadline) + '</p>' : '') +
+        (sp.source ? '<p class="small muted">' + rich(sp.source) + '</p>' : '') + '</div>' +
+        (safeUrl(sp.url) && sp.url ? '<p class="actions"><a class="btn" href="' + esc(sp.url) + '" rel="noopener">' + esc(sp.linkLabel || 'Learn more') + '</a></p>' : '') +
+        '</article>';
+      el.hidden = false;
+    });
+  }
+
   /* ---------- Boot ---------- */
+  getJSON('spotlight.json').then(renderSpotlight).catch(function () { renderSpotlight(null); });
   Promise.all([getJSON('site.json'), getJSON('events.json'), getJSON('members.json'), getJSON('resources.json'), getJSON('news.json')])
     .then(function (d) {
       buildChrome(d[0]); renderEvents(d[1]); renderMembers(d[2]); renderResources(d[3]); renderNews(d[4]); renderJoin(d[0]);
