@@ -36,5 +36,79 @@
     "profileLabel": "",
     "photo": "",
     "featured": true
+  },
+  {
+    "name": "Miu Koga",
+    "role": "",
+    "institution": "Hokkaido University",
+    "country": "Japan",
+    "stage": "PhD candidate",
+    "focus": "Genotype × environment × management (G×E×M) effects on the phenotype and grain yield of BNI-enabled wheat, studied in field experiments.",
+    "system": "BNI-enabled wheat",
+    "expertise": [
+      "Agronomy",
+      "Crop science",
+      "Field experiments"
+    ],
+    "profileUrl": "",
+    "profileLabel": "",
+    "photo": "",
+    "featured": false
+  },
+  {
+    "name": "Camilla Timmermann Krogh",
+    "role": "",
+    "institution": "University of Copenhagen",
+    "country": "Denmark",
+    "stage": "PhD candidate",
+    "focus": "Biochemical and genetic basis of BNI in sorghum roots, especially the production, localization and regulation of the BNI compound sorgoleone.",
+    "system": "Sorghum (*Sorghum bicolor*)",
+    "expertise": [
+      "Metabolomics (LC-MS)",
+      "Root exudate analysis",
+      "Raman microscopy (CRS)",
+      "Functional genomics"
+    ],
+    "profileUrl": "",
+    "profileLabel": "",
+    "photo": "",
+    "featured": false
+  },
+  {
+    "name": "Jessica LaFond",
+    "role": "",
+    "institution": "Oak Ridge National Laboratory",
+    "country": "USA",
+    "stage": "Postdoctoral researcher",
+    "focus": "High-throughput measurement of gross nitrification rates to study BNI in poplar, and identifying candidate molecules and genes through GWAS.",
+    "system": "Black cottonwood (*Populus trichocarpa*)",
+    "expertise": [
+      "Analytical chemistry",
+      "Mass spectrometry",
+      "Gross nitrification rates",
+      "GWAS"
+    ],
+    "profileUrl": "",
+    "profileLabel": "",
+    "photo": "",
+    "featured": false
+  },
+  {
+    "name": "Jonathan Lykke Sølve",
+    "role": "",
+    "institution": "University of Copenhagen",
+    "country": "Denmark",
+    "stage": "Postdoctoral researcher",
+    "focus": "BNI phenotyping in wheat using bioluminescent nitrifier assays, and how soil pH affects the efficacy and degradation of BNI compounds in soil.",
+    "system": "Wheat, in soil and hydroponics",
+    "expertise": [
+      "Nitrifier bioassays",
+      "High-throughput phenotyping",
+      "Soil microcosms"
+    ],
+    "profileUrl": "",
+    "profileLabel": "",
+    "photo": "",
+    "featured": false
   }
 ]
