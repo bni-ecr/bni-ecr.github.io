@@ -2,11 +2,10 @@
   "enabled": true,
   "until": "2027-01-31",
   "label": "Opportunity spotlight",
-  "title": "Early Career Recruitment Bursary, University of Aberdeen",
-  "text": "A travel bursary for early-career researchers to spend up to a week in Aberdeen co-developing a competitive postdoctoral or independent fellowship application with the School of Biological Sciences. Covers return travel and subsistence.",
-  "deadline": "Priority deadline: 15 January 2027 (rolling afterwards)",
+  "title": "Fellowship bursary to join Prof. Cécile Gubry-Rangin's group, University of Aberdeen",
+  "text": "Prof. Cécile Gubry-Rangin, who leads research on biological nitrification inhibition (BNI) at the University of Aberdeen, is looking for early-career researchers to join her group by securing their own postdoctoral or independent fellowship, with her support on the application, or to build their own research group in Aberdeen. Her department's Early Career Recruitment Bursary funds up to one week in Aberdeen to write the fellowship proposal together with her and other researchers there. It covers return travel and subsistence, and applicants submit a fully costed budget. If you are interested, contact Cécile directly.",
+  "deadline": "Priority deadline: 15 January 2027. Applications are considered on a rolling basis afterwards.",
   "linkLabel": "Read the call and how to apply",
   "url": "https://www.abdn.ac.uk/sbs/blog/early-career-recruitment-bursary-ecology-evolution-environment-and-ecophysiology/",
-  "source": "Shared by Prof. Cécile Gubry-Rangin. Not run by the BNI-ECR Network.",
   "_help": "Set enabled to false, or change until (YYYY-MM-DD), to hide this. Edit the text to feature something else."
 }
